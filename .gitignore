@@ -1,0 +1,37 @@
+.DS_Store
+*.log
+
+# Fichiers de configuration confidentiels
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dépendances
+node_modules/
+vendor/
+
+# Bases de données locales
+*.sqlite
+*.sqlite3
+*.db
+
+# Fichiers générés
+.next/
+out/
+build/
+coverage/
+
+# Journaux et fichiers temporaires
+storage/logs/
+
+# Données budgétaires confidentielles
+data/
+
+# Ancien backend
+backend/
+
+# Fichiers techniques générés
+*.tsbuildinfo
